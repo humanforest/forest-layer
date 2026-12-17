@@ -12,7 +12,7 @@
     "postinstall": "nuxt prepare .playground"
   },
   "dependencies": {
-    "@nuxt/ui": "^v2.18.4",
+    "@nuxt/ui": "4.12.2",
     "@vueuse/core": "^10.11.0",
     "@vueuse/nuxt": "^10.11.0",
     "@nuxtjs/i18n": "^8.3.3",
